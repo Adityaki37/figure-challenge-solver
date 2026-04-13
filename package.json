@@ -1,0 +1,26 @@
+{
+  "name": "figure-challenge-solver",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stagehand automation for the Figure browser challenge",
+  "type": "module",
+  "scripts": {
+    "start": "tsx automation.ts",
+    "decode-session": "tsx session_decoder.ts",
+    "check": "tsc --noEmit",
+    "audit:public": "node scripts/public-repo-audit.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@browserbasehq/stagehand": "3.0.8",
+    "dotenv": "^16.4.7",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "18.19.130",
+    "tsx": "^4.21.0",
+    "typescript": "^5.7.3"
+  }
+}
